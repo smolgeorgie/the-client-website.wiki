@@ -61,3 +61,4 @@
         </svg>
 ```
 bron: https://svgomg.net
+![Schermafbeelding 2023-10-04 111032](https://github.com/smolgeorgie/the-client-website/assets/144005439/21ba24b7-3b1f-4fe6-af93-3f6341686f6c)
