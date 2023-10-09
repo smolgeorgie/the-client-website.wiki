@@ -16,13 +16,17 @@ CSS: Gebruik commentaar in CSS voor uitzonderingen, zoals een dubbele class voor
 **5.  Property name stops in CSS. Zorg er altijd voor dat je een spatie gebruikt na een dubbele punt.**
 
 Hoe het niet moet: 
+```
 p {
   max-width:30em;
 }
+```
 
 Hoe het wel moet: 
+```
 p {
   max-width: 30em;
 }
+```
 
 
