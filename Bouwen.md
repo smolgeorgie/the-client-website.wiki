@@ -1,7 +1,7 @@
 # Code Conventie
 
-**1.   Gebruik alleen kleine letters in HTML en CSS, tenzij het gegenereerd is zoals een SVG. **
-**Kleurcodes zoals een #E5F8 moet geschreven worden als #e5f8.**
+**1. Gebruik alleen kleine letters in HTML en CSS, tenzij het gegenereerd is zoals een SVG. **
+Kleurcodes zoals een #E5F8 moet geschreven worden als #e5f8.
 
 **2. Gebruik commentaar in html om aan te duiden waar alles staat, zoals kopjes. **
 
