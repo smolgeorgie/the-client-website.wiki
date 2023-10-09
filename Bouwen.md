@@ -1,9 +1,9 @@
 # Code Conventie
 
-**1.  Gebruik alleen kleine letters in HTML en CSS, tenzij het gegenereerd is zoals een SVG. **
+**1.   Gebruik alleen kleine letters in HTML en CSS, tenzij het gegenereerd is zoals een SVG. **
 **Kleurcodes zoals een #E5F8 moet geschreven worden als #e5f8.**
 
-**2.  Gebruik commentaar in html om aan te duiden waar alles staat, zoals kopjes. **
+**2. Gebruik commentaar in html om aan te duiden waar alles staat, zoals kopjes. **
 
 HTML: Je kan in je html gaan filteren wanneer je naar een onderwerp op zoek bent. Het valt op, waardoor je niet door je hele code heen moet om te zien waar het exact staat. 
 
