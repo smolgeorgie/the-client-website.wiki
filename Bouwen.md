@@ -13,6 +13,6 @@ CSS: Gebruik commentaar in CSS voor uitzonderingen, zoals een dubbele class voor
 
 4.  Gebruik block content inkeping voor CSS. Zorg ervoor dat je alle CSS in een blok zet en de sluitingstag (}) op een regel eronder zet. Zo is het duidelijk waar het blok begint en eindigt. 
 
-5.  Property name stops in CSS. Zorg er altijd voor dat je een spatie gebruikt na een puntkomma.
+5.  Property name stops in CSS. Zorg er altijd voor dat je een spatie gebruikt na een dubbele punt.
 
 
