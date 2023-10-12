@@ -12,6 +12,6 @@ We hebben met onze groep + de groepen uit de andere klassen een teams meetings g
 
 - **Er moet een inzicht status komen:** Een status/result pagina. 
 
--**Het moet een tool zijn voor 1 bedrijf.** 
+- **Het moet een tool zijn voor 1 bedrijf.** 
 
 - **De stakeholders moeten gegarandeerd bij staan.**: Scores per betrokkenen. 
