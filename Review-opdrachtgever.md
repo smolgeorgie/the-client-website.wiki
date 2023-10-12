@@ -15,3 +15,12 @@ We hebben met onze groep + de groepen uit de andere klassen een teams meetings g
 - **Het moet een tool zijn voor 1 bedrijf.** 
 
 - **De stakeholders moeten gegarandeerd bij staan.**: Scores per betrokkenen. 
+
+### 📥 Onze ideeën
+
+- **Integreren van een dashboard**: Een tool, wat in de briefing werd benoemd, is niet het gene waar CrossMarx naar opzoek is. Deze hebben we aangepast naar de naam 'Dashboard'. 
+
+- **Inlog pagina met accounts:** Deze is voor meer inzicht, zodat het idee duidelijk is dat het alleen voor het bedrijf zelf is voor interne doeleinden.
+
+- **Beginnen met Figma**: We hebben het idee om te beginnen met het ontwerpen van de dashboard in Figma, om deze vervolgens eerst langs de opdrachtgever te halen. Zo weten we zeker dat we op dezelfde lijn zitten voordat we beginnen met het coderen van de dashboard. 
+
